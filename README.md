@@ -5,3 +5,6 @@
 [![Issues](https://img.shields.io/github/issues/franck-paul/sitemaps)](https://github.com/franck-paul/sitemaps/issues)
 [![License](https://img.shields.io/github/license/franck-paul/sitemaps)](https://github.com/franck-paul/sitemaps/blob/main/LICENSE)
 
+## Présentation
+
+Génère un plan de site XML pour faciliter l’exploration du blog par les moteurs de recherche.
