@@ -138,7 +138,7 @@ class Manage
             $default_tab = 'notifications';
         }
 
-        $head = App::backend()->page()->jsPageTabs($default_tab);
+        $head = App::backend()->page()->jsPageTabs($default_tab) . App::backend()->page()->jsConfirmClose('options-form');
 
         App::backend()->page()->openModule(My::name(), $head);
 
