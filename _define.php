@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Sitemaps',
         'Add XML Sitemaps',
         'Pep and contributors',
-        '10.1',
+        '10.2',
         [
-            'date'     => '2026-11-07T17:06:11+0100',
+            'date'     => '2026-12-19T10:47:24+0100',
             'requires' => [
                 ['core', '2.39'],
                 ['TemplateHelper'],
