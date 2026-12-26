@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\sitemaps;
@@ -22,6 +23,7 @@ use Dotclear\Database\Statement\SelectStatement;
 use Dotclear\Helper\Date;
 use Dotclear\Helper\Html\Html;
 use Dotclear\Interface\Core\BlogInterface;
+use Dotclear\Interface\Core\BlogWorkspaceInterface;
 
 class Sitemap
 {
@@ -42,10 +44,7 @@ class Sitemap
      */
     protected array $post_types = [];
 
-    /**
-     * @var \Dotclear\Interface\Core\BlogWorkspaceInterface
-     */
-    protected $settings;
+    protected BlogWorkspaceInterface $settings;
 
     public function __construct()
     {
